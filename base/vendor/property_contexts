@@ -43,3 +43,4 @@ ctl.stop$vendor.cp_diskserver      u:object_r:vendor_sprd_ctl_cp_diskserver_prop
 
 # Optional, device-configured double-tap wake control for the source Power HAL.
 ro.vendor.sprd.power.dt2w_node u:object_r:vendor_sprd_power_prop:s0 exact string
+ro.vendor.sprd.power.interactive_node u:object_r:vendor_sprd_power_prop:s0 exact string
