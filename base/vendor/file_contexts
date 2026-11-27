@@ -83,6 +83,7 @@
 /mnt/vendor/productinfo/otpdata(/.*)?                                                           u:object_r:vendor_sprd_camera_calibration_file:s0
 /mnt/vendor/productinfo/camera_flash_calibration_id_[0-9]+                                      u:object_r:vendor_sprd_camera_calibration_file:s0
 /mnt/vendor/productinfo/sensor_calibration_data(/.*)?                                            u:object_r:vendor_sprd_sensor_calibration_file:s0
+/mnt/vendor/sensorhub(/.*)?                                                                     u:object_r:vendor_sprd_sensor_calibration_file:s0
 /mnt/vendor/wifimac\.txt                                                                        u:object_r:vendor_sprd_wlan_mac_file:s0
 /mnt/vendor/btmac\.txt                                                                          u:object_r:vendor_sprd_bt_mac_file:s0
 /data/vendor/bluetooth                                                                          u:object_r:vendor_sprd_bt_data_file:s0
