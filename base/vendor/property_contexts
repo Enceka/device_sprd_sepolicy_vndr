@@ -6,6 +6,7 @@ ro.vendor.modem.                   u:object_r:vendor_sprd_radio_prop:s0 prefix s
 ro.vendor.radio.                   u:object_r:vendor_sprd_radio_prop:s0 prefix string
 vendor.radio.                      u:object_r:vendor_sprd_radio_prop:s0 prefix string
 vendor.ril.                        u:object_r:vendor_sprd_radio_prop:s0 prefix string
+vendor.sys.ril.agps.active         u:object_r:vendor_sprd_agps_active_prop:s0 exact bool
 vendor.sim.                        u:object_r:vendor_sprd_radio_prop:s0 prefix string
 vendor.data.                       u:object_r:vendor_sprd_radio_prop:s0 prefix string
 vendor.net.                        u:object_r:vendor_sprd_radio_prop:s0 prefix string
