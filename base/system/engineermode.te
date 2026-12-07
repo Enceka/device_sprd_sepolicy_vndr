@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+allow system_app vendor_sprd_srtd:unix_stream_socket connectto;
+allow system_app vendor_sprd_phasecheckserver:unix_stream_socket connectto;
