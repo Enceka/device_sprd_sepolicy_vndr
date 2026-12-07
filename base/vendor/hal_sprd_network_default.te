@@ -13,5 +13,6 @@ hwbinder_use(vendor_hal_sprd_network_default)
 # This local network-control service uses Binder and interface-control sockets.
 get_prop(vendor_hal_sprd_network_default, vendor_sprd_radio_prop)
 allow vendor_hal_sprd_network_default vendor_sprd_modem_control:unix_stream_socket connectto;
+allow vendor_hal_sprd_network_default proc_net_type:file rw_file_perms;
 allow vendor_hal_sprd_network_default self:global_capability_class_set net_admin;
 allowxperm vendor_hal_sprd_network_default self:udp_socket ioctl priv_sock_ioctls;
